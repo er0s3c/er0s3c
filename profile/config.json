@@ -1,0 +1,103 @@
+{
+  "username": "er0s3c",
+  "name": "er0s3c",
+  "role": "Cybersecurity student · Detection engineering · OT/ICS security",
+  "location": "Nicosia, Cyprus",
+
+  "photo": {
+    "file": "assets/photo.webp",
+    "crop": { "left": 135, "top": 60, "width": 440, "height": 440 },
+    "mask": { "cx": 0.5, "cy": 0.5, "rx": 0.46, "ry": 0.53 },
+    "backgroundSaturation": 0.32,
+    "contrast": [0.04, 0.96]
+  },
+
+  "about": [
+    { "message": "feat: building ördek, a web security lab with 27 exploitable scenarios", "date": "today" },
+    { "message": "learn: OT/ICS security, Modbus TCP and Siemens S7-1200 labs", "date": "this week" },
+    { "message": "fix: shipped patches to canonical/mir and the Ubuntu security docs", "date": "last month" },
+    { "message": "init: started out in cybersecurity with CTFs on TryHackMe", "date": "2024" }
+  ],
+
+  "stack": [
+    { "name": "Python", "icon": "python" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Linux", "icon": "linux" },
+    { "name": "Kali Linux", "icon": "kalilinux" },
+    { "name": "Wireshark", "icon": "wireshark" },
+    { "name": "Splunk", "icon": "splunk" },
+    { "name": "Wazuh", "icon": "wazuh", "fallback": "shield" },
+    { "name": "IBM QRadar", "icon": "ibm", "fallback": "radar" },
+    { "name": "MITRE ATT&CK", "icon": "mitre", "fallback": "matrix" },
+    { "name": "Siemens TIA", "icon": "siemens" },
+    { "name": "Modbus TCP", "icon": "modbus", "fallback": "network" },
+    { "name": "OPNsense", "icon": "opnsense" },
+    { "name": "OpenVPN", "icon": "openvpn" },
+    { "name": "TryHackMe", "icon": "tryhackme" }
+  ],
+
+  "projects": [
+    {
+      "name": "ördek",
+      "repo": "ordek",
+      "url": "https://github.com/er0s3c/ordek",
+      "description": "Exploitable web security training lab with 27 hands-on scenarios.",
+      "language": "TypeScript",
+      "tags": ["Next.js", "Docker", "web security"]
+    },
+    {
+      "name": "ördek club",
+      "repo": "ordek-club",
+      "url": "https://github.com/er0s3c/ordek-club",
+      "description": "Self-hosted club platform for live classes, assignments and instructor tools.",
+      "language": "TypeScript",
+      "tags": ["self-hosted", "education"]
+    },
+    {
+      "name": "osint-wayback-finder",
+      "repo": "osint-wayback-finder",
+      "url": "https://github.com/er0s3c/osint-wayback-finder",
+      "description": "Chrome extension for researching domain history through web archives and certificate logs.",
+      "language": "JavaScript",
+      "tags": ["OSINT", "Chrome extension"]
+    },
+    {
+      "name": "enhanced-subdomain-checker",
+      "repo": "enhanced-subdomain-checker",
+      "url": "https://github.com/er0s3c/enhanced-subdomain-checker",
+      "description": "Async scanner for DNS and TLS checks, with CSV, JSON and Excel reports.",
+      "language": "Python",
+      "tags": ["asyncio", "DNS", "TLS"]
+    }
+  ],
+
+  "links": [
+    { "label": "Instagram", "url": "https://www.instagram.com/er0s3c", "icon": "instagram" },
+    { "label": "GitHub", "url": "https://github.com/er0s3c", "icon": "github" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/er0s3c", "icon": "linkedin", "fallback": "profile" },
+    { "label": "Email", "url": "mailto:er0s3c@icloud.com", "icon": "email", "fallback": "mail" }
+  ],
+
+  "colors": {
+    "light": {
+      "background": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
+      "face": ["#F7D6D0", "#F3ABA2", "#EC756B", "#E1141A", "#B30E14", "#7E090D", "#420406"],
+      "languages": ["#9A0B10", "#E1141A", "#F08A80", "#F7C6BF", "#7A5E5A", "#D9BFB8"]
+    },
+    "dark": {
+      "background": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
+      "face": ["#3A0E11", "#5A0D12", "#86111A", "#B8141B", "#E1141A", "#FF5A5E", "#FFB8B4"],
+      "languages": ["#FF5A5E", "#E1141A", "#9A1218", "#5A0D12", "#A98F8B", "#4A3335"]
+    }
+  }
+}
